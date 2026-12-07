@@ -8,9 +8,6 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: ExpatHousing
 
     steps:
       - name: Checkout code
@@ -24,11 +21,20 @@ jobs:
 
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
+        with:
+          cmdline-tools-version: "16.0"
+
+      - name: Accept all Android SDK licenses
+        run: |
+          SDK_DIR="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-/usr/local/lib/android/sdk}}"
+          yes | "$SDK_DIR/cmdline-tools/16.0/bin/sdkmanager" --sdk_root="$SDK_DIR" --licenses || true
 
       - name: Grant execute permission for gradlew
+        working-directory: ExpatHousing
         run: chmod +x gradlew
 
       - name: Build app-debug.apk
+        working-directory: ExpatHousing
         run: ./gradlew assembleDebug --max-workers=2 -Dorg.gradle.jvmargs=-Xmx2048m
 
       - name: Upload APK artifact
