@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">سكن للمغتربين</string>
+    <string name="app_brand_en">ExpatHousing</string>
+    <string name="app_tagline">منصة السكن الطلابي الموثوق بالقرب من جامعتك</string>
+
+    <!-- Login -->
+    <string name="login_title">تسجيل الدخول</string>
+    <string name="login_subtitle">أدخل بيانات حسابك للوصول إلى سكنك الجامعي</string>
+    <string name="hint_username">اسم المستخدم</string>
+    <string name="hint_password">كلمة المرور</string>
+    <string name="btn_login">دخول</string>
+    <string name="btn_go_to_register">إنشاء حساب جديد</string>
+    <string name="demo_hint">حساب تجريبي: student / 123456</string>
+    <string name="error_empty_username">يرجى إدخال اسم المستخدم</string>
+    <string name="error_empty_password">يرجى إدخال كلمة المرور</string>
+    <string name="error_invalid_credentials">اسم المستخدم أو كلمة المرور غير صحيحة</string>
+
+    <!-- Register -->
+    <string name="register_title">إنشاء حساب طالب جديد</string>
+    <string name="register_subtitle">سجّل بياناتك لتصفح الشقق المتاحة بجوار جامعتك</string>
+    <string name="hint_full_name">الاسم الكامل</string>
+    <string name="hint_phone">رقم الهاتف المصري (01xxxxxxxxx)</string>
+    <string name="label_university">الجامعة</string>
+    <string name="hint_confirm_password">تأكيد كلمة المرور</string>
+    <string name="btn_register">إنشاء الحساب</string>
+    <string name="btn_back_to_login">لديك حساب بالفعل؟ تسجيل الدخول</string>
+    <string name="error_empty_full_name">يرجى إدخال الاسم الكامل</string>
+    <string name="error_invalid_egypt_phone">أدخل رقم هاتف مصري صحيح مكون من 11 رقم</string>
+    <string name="error_short_password">كلمة المرور يجب أن تكون 6 أحرف على الأقل</string>
+    <string name="error_password_mismatch">كلمتا المرور غير متطابقتين</string>
+    <string name="error_duplicate_username">اسم المستخدم مسجل مسبقاً، اختر اسماً آخر</string>
+    <string name="error_register_failed">تعذر إنشاء الحساب، حاول مرة أخرى</string>
+
+    <!-- Universities -->
+    <string name="all_universities">جميع الجامعات</string>
+    <string-array name="universities_list">
+        <item>جامعة الإسكندرية</item>
+        <item>جامعة عين شمس</item>
+        <item>جامعة كفر الشيخ</item>
+        <item>جامعة أسيوط</item>
+        <item>جامعة المنصورة</item>
+        <item>جامعة الزقازيق</item>
+        <item>جامعة القاهرة</item>
+        <item>جامعة حلوان</item>
+        <item>جامعة طنطا</item>
+        <item>جامعة بنها</item>
+    </string-array>
+
+    <!-- Home & Filters -->
+    <string name="welcome_user">مرحباً، %1$s</string>
+    <string name="filter_all">الكل</string>
+    <string name="filter_available">متاحة</string>
+    <string name="filter_unavailable">غير متاحة</string>
+    <string name="status_available">متاحة</string>
+    <string name="status_unavailable">غير متاحة</string>
+    <string name="price_per_month">%1$s ج.م / شهر</string>
+    <string name="beds_count">%1$d أسرّة</string>
+    <string name="single_bed">سرير واحد</string>
+    <string name="empty_apartments">لا توجد شقق مطابقة لخيارات البحث الحالية</string>
+    <string name="session_invalid_title">الجلسة غير صالحة</string>
+    <string name="session_invalid_message">لم يتم العثور على بيانات حسابك في قاعدة البيانات. يرجى إنشاء حساب جديد أو تسجيل الدخول.</string>
+    <string name="action_create_account">إنشاء حساب</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_favorites">المفضلة</string>
+    <string name="nav_add_apartment">إضافة شقة</string>
+    <string name="nav_profile">حسابي</string>
+
+    <!-- Apartment Details -->
+    <string name="details_title">تفاصيل الشقة</string>
+    <string name="amenities_title">المرافق المتوفرة</string>
+    <string name="amenity_wifi">واي فاي</string>
+    <string name="amenity_ac">تكييف</string>
+    <string name="amenity_washer">غسالة</string>
+    <string name="description_title">الوصف</string>
+    <string name="contact_whatsapp">واتساب</string>
+    <string name="contact_call">اتصال هاتفي</string>
+    <string name="whatsapp_message_template">مرحباً، أستفسر عن شقة "%1$s" المعروضة في تطبيق سكن للمغتربين.</string>
+    <string name="error_no_whatsapp">لا يوجد تطبيق واتساب أو متصفح لفتح الرابط</string>
+    <string name="reviews_title">تقييمات الطلاب</string>
+    <string name="no_reviews_yet">لا توجد تقييمات بعد، كن أول من يقيّم هذه الشقة!</string>
+    <string name="add_review_title">أضف تقييمك</string>
+    <string name="hint_review_comment">اكتب رأيك في الشقة والموقع والخدمات...</string>
+    <string name="btn_submit_review">إرسال التقييم</string>
+    <string name="error_empty_review">يرجى كتابة تعليق واختيار التقييم</string>
+    <string name="msg_review_added">تمت إضافة تقييمك وتحديث التقييم العام</string>
+    <string name="gallery_counter">%1$d / %2$d</string>
+
+    <!-- Add Apartment -->
+    <string name="add_apartment_title">إضافة شقة جديدة</string>
+    <string name="hint_apt_title">عنوان الشقة (مثال: شقة مفروشة بجوار الكلية)</string>
+    <string name="hint_apt_price">السعر الشهري (بالجنيه المصري)</string>
+    <string name="hint_apt_beds">عدد الأسرّة</string>
+    <string name="hint_apt_landlord_phone">رقم هاتف المالك (01xxxxxxxxx)</string>
+    <string name="hint_apt_description">وصف تفصيلي للشقة والقرب من الجامعة</string>
+    <string name="label_apt_available">الشقة متاحة حالياً للسكن</string>
+    <string name="btn_pick_photos">اختيار صور من الاستوديو</string>
+    <string name="photos_selected_count">تم اختيار %1$d صورة</string>
+    <string name="btn_publish_apartment">نشر الشقة</string>
+    <string name="error_apt_title">يرجى إدخال عنوان الشقة</string>
+    <string name="error_apt_price">يرجى إدخال سعر شهري صحيح</string>
+    <string name="error_apt_beds">يرجى إدخال عدد أسرّة صحيح</string>
+    <string name="error_apt_description">يرجى كتابة وصف للشقة</string>
+    <string name="msg_apartment_added">تمت إضافة الشقة بنجاح</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">الشقق المفضلة</string>
+    <string name="empty_favorites">لم تقم بإضافة أي شقة إلى المفضلة بعد</string>
+
+    <!-- Profile -->
+    <string name="profile_title">حسابي</string>
+    <string name="btn_change_avatar">تغيير الصورة الشخصية</string>
+    <string name="hint_new_password">كلمة مرور جديدة (اختياري)</string>
+    <string name="btn_save_profile">حفظ التعديلات</string>
+    <string name="btn_logout">تسجيل الخروج</string>
+    <string name="btn_switch_account">تبديل الحساب</string>
+    <string name="msg_profile_updated">تم تحديث بيانات حسابك بنجاح</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">تنبيهات السكن الجديد</string>
+    <string name="notification_channel_desc">إشعارات فورية عند توفر شقة جديدة في جامعتك</string>
+    <string name="notification_new_apartment_title">شقة متاحة في %1$s</string>
+    <string name="notification_new_apartment_body">تم نشر: %1$s — اضغط لعرض التفاصيل</string>
+</resources>

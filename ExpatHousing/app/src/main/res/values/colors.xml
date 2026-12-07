@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="navy_primary">#244C66</color>
+    <color name="navy_dark">#1A394E</color>
+    <color name="teal_accent">#397D83</color>
+    <color name="teal_light">#E0F0F1</color>
+    <color name="bg_surface">#EAF2F2</color>
+    <color name="card_white">#FFFFFF</color>
+    <color name="text_primary">#203442</color>
+    <color name="text_secondary">#71818A</color>
+    <color name="divider_light">#D5E2E3</color>
+
+    <color name="status_available_text">#1E7E34</color>
+    <color name="status_available_bg">#E6F4EA</color>
+    <color name="status_unavailable_text">#C62828</color>
+    <color name="status_unavailable_bg">#FCE8E6</color>
+
+    <color name="whatsapp_green">#128C7E</color>
+    <color name="star_gold">#F4B400</color>
+    <color name="heart_red">#E53935</color>
+    <color name="shimmer_base">#D6E3E4</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
